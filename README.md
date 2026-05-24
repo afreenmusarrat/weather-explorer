@@ -1,16 +1,64 @@
-# React + Vite
+# Weather Explorer 🌤️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Weather Explorer is a dynamic React application which fetches real-time weather data and 5-day forecasts, providing users with a fast and intuitive way to check the weather by entering a location or using their browser's native geolocation.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Custom Location Search:** Users can enter a city name, zip code, or landmark to retrieve current weather conditions.
+* **Geolocation Support:** A "My Location" button allows users to fetch weather data based on their current GPS coordinates.
+* **Current Weather Details:** Displays the current temperature, weather conditions, humidity, and wind speed.
+* **5-Day Forecast:** Displays a clear, organized grid of the upcoming 5-day weather forecast. 
+* **Error Handling:** Provides user-friendly error messages if a location is not found or if the API request fails.
+* **Responsive Design:** A clean, mobile-friendly web layout.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Framework:** React (bootstrapped with Vite), **HTTP Client:** Axios, **Icons:** React Icons & OpenWeatherMap standard icons, **API:** OpenWeatherMap API
+
+## Prerequisites
+
+Before running this project, you will need:
+
+* [Node.js](https://nodejs.org/) installed on your machine.
+* A free API key from [OpenWeatherMap](https://openweathermap.org/).
+
+## Setup & Installation
+
+**1. Clone the repository and navigate to the project folder:**
+
+```bash
+git clone <your-repo-url>
+cd weather-app
+
+```
+
+**2. Install the dependencies:**
+
+```bash
+npm install
+
+```
+
+**3. Configure the API Key:**
+Open `src/App.jsx` and locate the `API_KEY` variable at the top of the file. Replace the placeholder string with your actual OpenWeatherMap API key:
+
+```javascript
+const API_KEY = 'YOUR_OPENWEATHERMAP_API_KEY'; 
+
+```
+
+**4. Start the development server:**
+
+```bash
+npm run dev
+
+```
+
+**5. View the app:**
+Open your browser and navigate to `http://localhost:5173/` to see the application running.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+About:
+PM Accelerator Program is designed to support PM professionals through every stage of their careers. From students looking for entry-level jobs to Directors looking to take on a leadership role, their program has helped over hundreds of students fulfill their career aspirations. The PM community is ambitious and committed. Through the program they have learnt, honed and developed new PM and leadership skills, giving them a strong foundation for their future endeavors.
